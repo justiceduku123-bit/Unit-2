@@ -1,0 +1,14 @@
+This is contains three sheets ,
+Students,List of students with gender
+Subjects,Subjects offered and teachers
+Scores,"Exam results,linked by student and subject IDs"
+,
+Create a new sheet: Project Summary,
+,
+Field,Content
+Name,Justice Duku
+Domain,Education
+Cleaning Summary,"Removed duplicates, trimmed spaces, standardized text and dates, handled missing scores."
+Key Insights,1. Highest average in Science (87%)
+, 2. Lowest in ICT (62%)
+,3. Class Average 62%

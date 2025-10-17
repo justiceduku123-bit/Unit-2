@@ -1,0 +1,3 @@
+Cleaning task,,SHEET
+Remove duplicates,Select all -Data-Data cleanup-remove duplicates,Students
+Stabderdized dates,select date column-format-Number -date,Scores
